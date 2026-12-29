@@ -1,0 +1,10 @@
+characters = {
+	VOK_leader = {
+		name = VOK_leader
+		country_leader = {
+			ideology = fascism_ideology
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+}

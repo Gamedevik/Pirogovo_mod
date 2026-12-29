@@ -1,0 +1,72 @@
+PSN = {
+	color = rgb { 130 205 255 }
+	color_ui = rgb { 130 205 255 }
+}
+MRK = {
+	color = rgb { 14 71 121 }
+	color_ui = rgb { 14 71 121 }
+}
+KNZ = {
+	color = rgb { 181 30 255 }
+	color_ui = rgb { 181 30 255 }
+}
+RZB = {
+	color = rgb { 89 89 89 }
+	color_ui = rgb { 89 89 89 }
+}
+GES = {
+	color = rgb { 40 20 176 }
+	color_ui = rgb { 40 20 176 }
+}
+ZHD = {
+	color = rgb { 237 69 67 }
+	color_ui = rgb { 237 69 67 }
+}
+SHG = {
+	color = rgb { 255 91 201 }
+	color_ui = rgb { 255 91 201 }
+}
+PSD = {
+	color = rgb { 242 203 123 }
+	color_ui = rgb { 242 203 123 }
+}
+AFR = {
+	color = rgb { 121 61 14 }
+	color_ui = rgb { 121 61 14 }
+}
+VOK = {
+	color = rgb { 27 173 3 }
+	color_ui = rgb { 27 173 3 }
+}
+MTL = {
+	color = rgb { 155 222 21 }
+	color_ui = rgb { 155 222 21 }
+}
+VVS = {
+	color = rgb { 255 210 30 }
+	color_ui = rgb { 255 210 30 }
+}
+RAK = {
+	color = rgb { 120 120 120 }
+	color_ui = rgb { 120 120 120 }
+}
+PBR = {
+	color = rgb { 151 161 0 }
+	color_ui = rgb { 151 161 0 }
+}
+PYA = {
+	color = rgb { 124 242 123 }
+	color_ui = rgb { 124 242 123 }
+}
+STU = {
+	color = rgb { 93 13 114 }
+	color_ui = rgb { 93 13 114 }
+}
+SHT = {
+	color = rgb { 4 233 123 }
+	color_ui = rgb { 4 233 123 }
+}
+PWL = {
+	color = rgb { 66 72 58 }
+	color_ui = rgb { 66 72 58 }
+}

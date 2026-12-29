@@ -1,0 +1,19 @@
+state = {
+	id = 3
+	name = "PIRSTATE_3"
+	manpower = 3501
+	state_category = town
+	history = {
+		owner = KNZ
+		add_core_of = KNZ
+		victory_points = { 13 5 }
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			arms_factory = 1
+		}
+	}
+	provinces = {
+		10 12 13
+	}
+}

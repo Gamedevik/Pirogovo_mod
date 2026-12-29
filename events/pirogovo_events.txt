@@ -1,0 +1,40 @@
+add_namespace = pirogovo
+
+country_event = {
+	id = pirogovo.1
+	title = pirogovo.1.t
+	desc = pirogovo.1.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = pirogovo.1.a
+		add_political_power = 100
+	}
+}
+
+country_event = {
+	id = pirogovo.10
+	title = pirogovo.10.t
+	desc = pirogovo.10.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = pirogovo.10.a
+		remove_ideas = KNZ_balding_1
+		add_ideas = KNZ_balding_2
+		country_event = { id = pirogovo.11 days = 365 random_days = 90 }
+	}
+}
+
+country_event = {
+	id = pirogovo.11
+	title = pirogovo.11.t
+	desc = pirogovo.11.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = pirogovo.11.a
+		remove_ideas = KNZ_balding_2
+		add_ideas = KNZ_balding_3
+	}
+}

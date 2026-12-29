@@ -1,0 +1,133 @@
+bookmarks = {
+	bookmark = {
+		name = PIROGOVO_BOOKMARK
+		desc = PIROGOVO_BOOKMARK_DESC
+		date = 2026.1.1.12
+		picture = GFX_select_date_1936
+		default_country = "KNZ"
+		default = yes
+
+		"PSN" = {
+			history = "PSN_BOOKMARK_DESC"
+			ideology = democratic
+			ideas = {
+				agony_principality
+			}
+		}
+		"MRK" = {
+			history = "MRK_BOOKMARK_DESC"
+			ideology = neutrality
+			ideas = {
+				agony_principality
+			}
+		}
+		"KNZ" = {
+			history = "KNZ_BOOKMARK_DESC"
+			ideology = neutrality
+			ideas = {
+				agony_principality
+			}
+		}
+		"RZB" = {
+			history = "RZB_BOOKMARK_DESC"
+			ideology = neutrality
+			ideas = {
+				agony_principality
+			}
+		}
+		"GES" = {
+			history = "GES_BOOKMARK_DESC"
+			ideology = communism
+			ideas = {
+				agony_principality
+			}
+		}
+		"ZHD" = {
+			history = "ZHD_BOOKMARK_DESC"
+			ideology = communism
+			ideas = {
+				agony_principality
+			}
+		}
+		"SHG" = {
+			history = "SHG_BOOKMARK_DESC"
+			ideology = neutrality
+			ideas = {
+				agony_principality
+			}
+		}
+		"PSD" = {
+			history = "PSD_BOOKMARK_DESC"
+			ideology = neutrality
+			ideas = {
+				agony_principality
+			}
+		}
+		"AFR" = {
+			history = "AFR_BOOKMARK_DESC"
+			ideology = democratic
+			ideas = {
+				agony_principality
+			}
+		}
+		"VOK" = {
+			history = "VOK_BOOKMARK_DESC"
+			ideology = fascism
+			ideas = {
+				agony_principality
+			}
+		}
+		"MTL" = {
+			history = "MTL_BOOKMARK_DESC"
+			ideology = neutrality
+			ideas = {
+				agony_principality
+			}
+		}
+		"VVS" = {
+			history = "VVS_BOOKMARK_DESC"
+			ideology = neutrality
+			ideas = {
+				agony_principality
+			}
+		}
+		"RAK" = {
+			history = "RAK_BOOKMARK_DESC"
+			ideology = communism
+			ideas = {
+				agony_principality
+			}
+		}
+		"PBR" = {
+			history = "PBR_BOOKMARK_DESC"
+			ideology = neutrality
+			ideas = {
+				agony_principality
+			}
+		}
+		"PYA" = {
+			history = "PYA_BOOKMARK_DESC"
+			ideology = neutrality
+			ideas = {
+				agony_principality
+			}
+		}
+		"STU" = {
+			history = "STU_BOOKMARK_DESC"
+			ideology = democratic
+			ideas = {
+				agony_principality
+			}
+		}
+		"SHT" = {
+			history = "SHT_BOOKMARK_DESC"
+			ideology = democratic
+			ideas = {
+				agony_principality
+			}
+		}
+		"---" = {
+			history = "OTHER_PIROGOVO_BOOKMARK_DESC"
+		}
+	}
+}

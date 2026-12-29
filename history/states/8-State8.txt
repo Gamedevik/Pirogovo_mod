@@ -1,0 +1,18 @@
+state = {
+	id = 8
+	name = "PIRSTATE_8"
+	manpower = 2382
+	state_category = town
+	history = {
+		owner = GES
+		add_core_of = GES
+		victory_points = { 25 5 }
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 2
+		}
+	}
+	provinces = {
+		25 26
+	}
+}

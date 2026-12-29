@@ -1,0 +1,126 @@
+focus_tree = {
+	id = knz_focus_tree
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			tag = KNZ
+		}
+	}
+	default = no
+	continuous_focus_position = { x = 50 y = 1000 }
+
+	focus = {
+		id = KNZ_gather_guard
+		icon = GFX_goal_generic_political_pressure
+		x = 4
+		y = 0
+		cost = 5
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_political_power = 50
+			add_stability = 0.05
+		}
+	}
+	focus = {
+		id = KNZ_crush_bandits
+		icon = GFX_goal_generic_political_pressure
+		prerequisite = { focus = KNZ_gather_guard }
+		mutually_exclusive = { focus = KNZ_deal_with_bandits }
+		relative_position_id = KNZ_gather_guard
+		x = -3
+		y = 1
+		cost = 7
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_war_support = 0.10
+			add_manpower = 300
+		}
+	}
+	focus = {
+		id = KNZ_deal_with_bandits
+		icon = GFX_goal_generic_political_pressure
+		prerequisite = { focus = KNZ_gather_guard }
+		mutually_exclusive = { focus = KNZ_crush_bandits }
+		relative_position_id = KNZ_gather_guard
+		x = 3
+		y = 1
+		cost = 7
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_political_power = 75
+			add_stability = 0.05
+		}
+	}
+	focus = {
+		id = KNZ_tolls
+		icon = GFX_goal_generic_production
+		prerequisite = { focus = KNZ_gather_guard }
+		relative_position_id = KNZ_gather_guard
+		x = 0
+		y = 1
+		cost = 5
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_ideas = KNZ_toll
+		}
+	}
+	focus = {
+		id = KNZ_dynastic_marriages
+		icon = GFX_goal_generic_propaganda
+		prerequisite = { focus = KNZ_tolls }
+		relative_position_id = KNZ_gather_guard
+		x = 0
+		y = 2
+		cost = 7
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_ideas = KNZ_dynastic_marriages
+			add_political_power = 25
+		}
+	}
+	focus = {
+		id = KNZ_buy_wig
+		icon = GFX_goal_generic_small_arms
+		prerequisite = { focus = KNZ_crush_bandits }
+		relative_position_id = KNZ_gather_guard
+		x = -3
+		y = 2
+		cost = 5
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_ideas = KNZ_wig
+		}
+	}
+	focus = {
+		id = KNZ_senate_pressure
+		icon = GFX_goal_generic_demand_territory
+		prerequisite = { focus = KNZ_deal_with_bandits }
+		relative_position_id = KNZ_gather_guard
+		x = 3
+		y = 2
+		cost = 8
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_political_power = 100
+			add_stability = 0.05
+		}
+	}
+	focus = {
+		id = KNZ_grand_ruler
+		icon = GFX_goal_generic_national_unity
+		prerequisite = { focus = KNZ_dynastic_marriages }
+		prerequisite = { focus = KNZ_buy_wig }
+		prerequisite = { focus = KNZ_senate_pressure }
+		relative_position_id = KNZ_gather_guard
+		x = 0
+		y = 4
+		cost = 10
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			country_event = { id = pirogovo.1 }
+			add_stability = 0.10
+			add_war_support = 0.10
+		}
+	}
+}

@@ -1,0 +1,18 @@
+state = {
+	id = 1
+	name = "PIRSTATE_1"
+	manpower = 4448
+	state_category = town
+	history = {
+		owner = PSN
+		add_core_of = PSN
+		victory_points = { 3 5 }
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+		}
+	}
+	provinces = {
+		1 2 3 4
+	}
+}

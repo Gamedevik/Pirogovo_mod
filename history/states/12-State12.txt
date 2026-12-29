@@ -1,0 +1,17 @@
+state = {
+	id = 12
+	name = "PIRSTATE_12"
+	manpower = 2699
+	state_category = rural
+	history = {
+		owner = PSD
+		add_core_of = PSD
+		victory_points = { 41 3 }
+		buildings = {
+			infrastructure = 3
+		}
+	}
+	provinces = {
+		38 40 41
+	}
+}

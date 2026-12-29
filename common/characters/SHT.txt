@@ -1,0 +1,10 @@
+characters = {
+	SHT_leader = {
+		name = SHT_leader
+		country_leader = {
+			ideology = conservatism
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+}

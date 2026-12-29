@@ -1,0 +1,13 @@
+state = {
+	id = 29
+	name = "PIRSTATE_29"
+	manpower = 1
+	state_category = wasteland
+	impassable = yes
+	history = {
+		owner = PWL
+	}
+	provinces = {
+		103 105 107 108 110 111 116 117 118
+	}
+}

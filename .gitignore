@@ -1,0 +1,15 @@
+# Временные файлы и кэш
+*.log
+*.tmp
+*.bak
+*.autosave
+
+# Системные файлы
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# Компилированные файлы (если есть)
+*.obj
+*.dll
+*.pdb

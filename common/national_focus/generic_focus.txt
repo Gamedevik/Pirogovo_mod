@@ -1,0 +1,125 @@
+focus_tree = {
+	id = pirg_generic_focus
+	country = {
+		factor = 0
+		modifier = {
+			add = 5
+			tag = PSN
+		}
+		modifier = {
+			add = 5
+			tag = MRK
+		}
+		modifier = {
+			add = 5
+			tag = RZB
+		}
+		modifier = {
+			add = 5
+			tag = GES
+		}
+		modifier = {
+			add = 5
+			tag = ZHD
+		}
+		modifier = {
+			add = 5
+			tag = SHG
+		}
+		modifier = {
+			add = 5
+			tag = PSD
+		}
+		modifier = {
+			add = 5
+			tag = AFR
+		}
+		modifier = {
+			add = 5
+			tag = VOK
+		}
+		modifier = {
+			add = 5
+			tag = MTL
+		}
+		modifier = {
+			add = 5
+			tag = VVS
+		}
+		modifier = {
+			add = 5
+			tag = RAK
+		}
+		modifier = {
+			add = 5
+			tag = PBR
+		}
+		modifier = {
+			add = 5
+			tag = PYA
+		}
+		modifier = {
+			add = 5
+			tag = STU
+		}
+		modifier = {
+			add = 5
+			tag = SHT
+		}
+	}
+	default = no
+
+	focus = {
+		id = PIRG_consolidate
+		icon = GFX_goal_generic_political_pressure
+		x = 1
+		y = 0
+		cost = 5
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_political_power = 50
+		}
+	}
+	focus = {
+		id = PIRG_taxes
+		icon = GFX_goal_generic_production
+		prerequisite = { focus = PIRG_consolidate }
+		relative_position_id = PIRG_consolidate
+		x = 0
+		y = 1
+		cost = 5
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_political_power = 25
+			add_stability = 0.02
+		}
+	}
+	focus = {
+		id = PIRG_order
+		icon = GFX_goal_generic_national_unity
+		prerequisite = { focus = PIRG_consolidate }
+		relative_position_id = PIRG_consolidate
+		x = 2
+		y = 1
+		cost = 5
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_stability = 0.05
+		}
+	}
+	focus = {
+		id = PIRG_militia
+		icon = GFX_goal_generic_political_pressure
+		prerequisite = { focus = PIRG_taxes focus = PIRG_order }
+		relative_position_id = PIRG_consolidate
+		x = 1
+		y = 2
+		cost = 7
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_manpower = 200
+			add_war_support = 0.05
+		}
+	}
+}
+

@@ -1,0 +1,6 @@
+supply_area = {
+	id = 2
+	name = "PIRSA_2"
+	value = 12
+	state_ids = { 22 23 25 28 }
+}

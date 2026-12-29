@@ -1,0 +1,10 @@
+characters = {
+	RZB_leader = {
+		name = RZB_leader
+		country_leader = {
+			ideology = despotism
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+}

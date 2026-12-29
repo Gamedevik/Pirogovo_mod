@@ -1,0 +1,10 @@
+characters = {
+	AFR_leader = {
+		name = AFR_leader
+		country_leader = {
+			ideology = liberalism
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+}

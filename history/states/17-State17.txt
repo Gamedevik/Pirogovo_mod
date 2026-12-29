@@ -1,0 +1,18 @@
+state = {
+	id = 17
+	name = "PIRSTATE_17"
+	manpower = 1500
+	state_category = town
+	history = {
+		owner = RAK
+		add_core_of = RAK
+		victory_points = { 51 5 }
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+		}
+	}
+	provinces = {
+		51
+	}
+}

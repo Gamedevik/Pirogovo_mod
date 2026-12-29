@@ -1,0 +1,18 @@
+state = {
+	id = 14
+	name = "PIRSTATE_14"
+	manpower = 3026
+	state_category = town
+	history = {
+		owner = VOK
+		add_core_of = VOK
+		victory_points = { 45 5 }
+		buildings = {
+			infrastructure = 3
+			arms_factory = 1
+		}
+	}
+	provinces = {
+		45 46 47
+	}
+}
